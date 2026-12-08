@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "xmeye-cloud"
+version = "0.1.0"
+description = "Python client for Xiongmai/XMEye CloudID P2P (NAT-punch) camera connections, tunneling the DVRIP protocol"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
